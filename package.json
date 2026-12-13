@@ -1,0 +1,1 @@
+{"description":"One short DIY inspired-by perfume recipe in drops, built backwards so the citrus stays bright.","license":"MIT","name":"coco-copycat-recipe","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
